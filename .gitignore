@@ -230,3 +230,12 @@ __marimo__/
 .vscode/
 .RData
 .RDataTmp
+
+# Licensed vendor data (OptionsDX, Databento): do not commit
+data/
+GLBX-*/
+*.zst
+
+# Local tool caches
+.matplotlib-cache/
+.fontconfig.conf
